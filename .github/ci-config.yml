@@ -1,1 +1,7 @@
 version: 1
+parts:
+  fs25-verify:
+    files:
+      - modDesc.xml
+      - scripts/AIHelperRefillSourceFix.lua
+      - icons/icon_AIHelperRefillSourceFix.dds
